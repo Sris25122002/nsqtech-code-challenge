@@ -1,0 +1,24 @@
+<div class="login-container">
+  <div class="card">
+    <h2>MPloyChek Login</h2>
+    <p>Digital Background Verification Portal</p>
+
+    <input type="text" placeholder="User ID" [(ngModel)]="userId">
+    <input type="password" placeholder="Password" [(ngModel)]="password">
+
+    <select [(ngModel)]="role">
+      <option value="">Select Role</option>
+      <option value="General User">General User</option>
+      <option value="Admin">Admin</option>
+    </select>
+
+    <button (click)="login()">Login</button>
+
+    <p class="error">{{ error }}</p>
+
+    <small>
+      Admin: admin / admin123 <br>
+      User: user / user123
+    </small>
+  </div>
+</div>

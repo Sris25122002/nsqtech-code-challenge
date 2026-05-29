@@ -1,0 +1,72 @@
+<p>dashboard works!</p>
+<div class="dashboard">
+  <header>
+    <h2>Welcome, {{ user.name }}</h2>
+    <button (click)="logout()">Logout</button>
+  </header>
+
+  <section class="user-card">
+    <h3>User Details</h3>
+    <p><b>User ID:</b> {{ user.userId }}</p>
+    <p><b>Role:</b> {{ user.role }}</p>
+  </section>
+
+  <section>
+    <h3>Verification Records</h3>
+
+    <div *ngIf="loading" class="loader">
+      Loading records... Please wait
+    </div>
+
+    <table *ngIf="!loading">
+      <tr>
+        <th>ID</th>
+        <th>Candidate Name</th>
+        <th>Verification Type</th>
+        <th>Status</th>
+      </tr>
+
+      <tr *ngFor="let record of records">
+        <td>{{ record.id }}</td>
+        <td>{{ record.candidateName }}</td>
+        <td>{{ record.verificationType }}</td>
+        <td>{{ record.status }}</td>
+      </tr>
+    </table>
+  </section>
+
+  <section *ngIf="user.role === 'Admin'" class="admin-panel">
+    <h3>Admin User Management</h3>
+
+    <input placeholder="Name" [(ngModel)]="newUser.name">
+    <input placeholder="User ID" [(ngModel)]="newUser.userId">
+    <input placeholder="Password" [(ngModel)]="newUser.password">
+
+    <select [(ngModel)]="newUser.role">
+      <option value="General User">General User</option>
+      <option value="Admin">Admin</option>
+    </select>
+
+    <button (click)="addUser()">Add User</button>
+
+    <table>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>User ID</th>
+        <th>Role</th>
+        <th>Action</th>
+      </tr>
+
+      <tr *ngFor="let u of users">
+        <td>{{ u.id }}</td>
+        <td>{{ u.name }}</td>
+        <td>{{ u.userId }}</td>
+        <td>{{ u.role }}</td>
+        <td>
+          <button class="delete" (click)="deleteUser(u.id)">Delete</button>
+        </td>
+      </tr>
+    </table>
+  </section>
+</div>

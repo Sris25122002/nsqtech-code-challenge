@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "candidateName": "Rahul Sharma",
+    "verificationType": "Employment Check",
+    "status": "Completed"
+  },
+  {
+    "id": 2,
+    "candidateName": "Priya Kumar",
+    "verificationType": "Education Check",
+    "status": "Pending"
+  },
+  {
+    "id": 3,
+    "candidateName": "Arjun Mehta",
+    "verificationType": "Address Check",
+    "status": "In Progress"
+  }
+]

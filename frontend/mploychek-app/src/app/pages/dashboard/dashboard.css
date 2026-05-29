@@ -1,0 +1,62 @@
+.dashboard {
+  padding: 30px;
+  background: #f4f6fb;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  background: #1d2671;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.user-card, section {
+  background: white;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background: #1d2671;
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+input, select {
+  padding: 10px;
+  margin: 8px;
+}
+
+button {
+  padding: 10px 15px;
+  background: #1d2671;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.delete {
+  background: crimson;
+}
+
+.loader {
+  padding: 20px;
+  background: #fff3cd;
+  border-radius: 8px;
+  color: #856404;
+}
